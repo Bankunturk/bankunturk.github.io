@@ -1,0 +1,4 @@
+/* พื้นหลังน้องเตริกตัวเล็กๆ กระจายทั่วหน้า */
+body::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;background:url(mascot-bg.webp) 0 0/820px repeat;opacity:.16}
+@media (max-width:640px){body::before{background-size:560px;opacity:.14}}
+@media print{body::before{display:none}}
